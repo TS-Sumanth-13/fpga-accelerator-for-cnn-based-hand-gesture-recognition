@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (kept external)
+dataset/
+datasets/
+data/
+
+# Models (optional if very large)
+*.h5
+*.keras
+
+# Vivado / Vitis temp
+.vivado/
+.vitis/
+*.jou
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
